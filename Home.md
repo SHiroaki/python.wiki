@@ -9,3 +9,15 @@
                                    in (r'[a-z]', r'[A-Z]', r'[0-9]'))`
 
 
+最も求められている文字を検査している最中、大文字と小文字は区別しません。 つまり、検索の目的については"A" == "a"ということです。 記号、数字、空白は数えないことに注意してください。文字だけです　　
+`    new_text = ""
+
+    for c in text.lower():
+
+        if c.isalpha():
+
+            new_text += c
+
+    return max(sorted(set(new_text)), key=new_text.count)
+
+`
