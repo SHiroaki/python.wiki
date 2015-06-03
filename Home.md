@@ -14,10 +14,44 @@
 
     for c in text.lower():
 
+
+
         if c.isalpha():
 
             new_text += c
 
     return max(sorted(set(new_text)), key=new_text.count)
+
+`  
+入力した数値を英語に直す
+`HUNDRED = [num + " hundred" for num in FIRST_TEN]
+
+def checkio(number):
+
+    words = []
+
+    if number > 99:
+
+        place, number = divmod(number, 100)
+
+        words.append(HUNDRED[place-1])
+
+    if number > 19:
+
+        place, number = divmod(number, 10)
+
+        words.append(OTHER_TENS[place-2])
+
+    if number > 9:
+
+        words.append(SECOND_TEN[number-10])
+
+        number = 0
+
+    if number > 0:
+
+        words.append(FIRST_TEN[number-1])
+
+    return " ".join(words)
 
 `
