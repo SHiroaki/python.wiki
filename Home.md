@@ -55,3 +55,37 @@ def checkio(number):
     return " ".join(words)
 
 `
+
+  
+グラフ上でつながっているかどうかしらべる  
+`
+
+def check_connection(n, A, B):
+
+    visited = set()
+
+    toVisit = {A}
+
+    while toVisit:
+
+        current = toVisit.pop()
+
+        visited |= {current}
+
+        for l in n:
+
+            a,b = l.split('-')
+
+            if b == current: a,b = b,a
+
+            if a == current and b not in visited:
+
+                if b == B:
+
+                    return True
+
+                toVisit |= {b}
+
+    return False
+
+`
