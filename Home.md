@@ -37,6 +37,8 @@ def checkio(number):
         words.append(HUNDRED[place-1])
 
     if number > 19:
+  
+リストから偶数番目とか出すときはスライスを有効に使おう
 
         place, number = divmod(number, 10)
 
