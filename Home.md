@@ -91,3 +91,5 @@ def check_connection(n, A, B):
     return False
 
 `
+
+リストから偶数番目とかを取り出すときはスライスを有効に使う
