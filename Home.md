@@ -93,4 +93,17 @@ def check_connection(n, A, B):
 `
 
 * リストから偶数番目とかを取り出すときはスライスを有効に使う  
-* 簡単な文字列の検索はinでできる
+* 簡単な文字列の検索はinでできる  
+
+* 文字列が３つ以上つながっていたらTrueを返す
+`    succ = 0
+
+    for word in words.split():
+
+        succ = (succ + 1)*word.isalpha()
+
+        if succ == 3: return True
+
+    else: return False
+
+`
