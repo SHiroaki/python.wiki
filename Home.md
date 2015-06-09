@@ -106,4 +106,6 @@ def check_connection(n, A, B):
         if succ == 3: return True
 
     else: return False
-`
+`  
+
+正規表現で置換subするときは置換文字列に関数を与えると複数のマッチにも対応できる
